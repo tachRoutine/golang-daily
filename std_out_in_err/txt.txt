@@ -1,0 +1,3 @@
+Just playing around the the std files
+number of bytes written from the first message:  38
+Hello stdout!
