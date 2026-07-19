@@ -7,6 +7,7 @@ import (
 )
 
 var wg sync.WaitGroup
+var mut sync.Mutex
 
 func main() {
 	websiteList := []string{
@@ -30,6 +31,9 @@ func getStatusCode(url string) {
 	if err != nil {
 		fmt.Println("Some error occured")
 	} else {
+		mut.Lock()
+		// do something here
+		mut.Unlock() 
 		fmt.Printf("status code %d for %s\n", res.StatusCode, url)
 	}
 
